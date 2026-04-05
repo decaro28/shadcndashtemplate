@@ -1,6 +1,6 @@
 Contraints:
-- You are only allowed to use shadcn/ui components, never code components from scratch.
-- You must make exclusively controlled for everything in globals.css
+- You are only allowed to use shadcn/ui components, never create a custom component that replaces an existing shadcn component.
+- You must make exclusively controlled for everything in globals.css. Never use inline styles.
 - Prioritize system-wide consistency. Every page, component, and interaction should follow shared patterns so the product remains cohesive, and future edits or new pages can be implemented quickly in the same style.
 - You must make everything device responsive
 - Use shadcn skill for implementation
